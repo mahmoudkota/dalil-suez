@@ -1,0 +1,59 @@
+{
+  "note": "Home page category photos. All from Pexels under the Pexels licence (free for commercial use, no attribution required). Cropped to 4:3, 800x600 and 400x300 JPEG. No people in any photo: the owner asked for none.",
+  "photos": {
+    "restaurants": {
+      "source": "pexels",
+      "id": 30951016,
+      "page": "https://www.pexels.com/photo/cozy-modern-restaurant-interior-with-dining-tables-30951016/",
+      "file": "src/cats/restaurants.jpg"
+    },
+    "doctors": {
+      "source": "pexels",
+      "id": 7789616,
+      "page": "https://www.pexels.com/photo/special-medical-bed-desk-and-chairs-in-medical-cabinet-7789616/",
+      "file": "src/cats/doctors.jpg"
+    },
+    "shops": {
+      "source": "pexels",
+      "id": 5531010,
+      "page": "https://www.pexels.com/photo/interior-of-shop-with-various-goods-5531010/",
+      "file": "src/cats/shops.jpg"
+    },
+    "services": {
+      "source": "pexels",
+      "id": 5853933,
+      "page": "https://www.pexels.com/photo/metal-wrenches-on-a-wooden-surface-5853933/",
+      "file": "src/cats/services.jpg"
+    },
+    "training": {
+      "source": "pexels",
+      "id": 10036827,
+      "page": "https://www.pexels.com/photo/an-empty-classroom-10036827/",
+      "file": "src/cats/training.jpg"
+    },
+    "venues": {
+      "source": "pexels",
+      "id": 33852660,
+      "page": "https://www.pexels.com/photo/elegant-empty-banquet-hall-with-luxurious-decor-33852660/",
+      "file": "src/cats/venues.jpg"
+    },
+    "companies": {
+      "source": "pexels",
+      "id": 12703094,
+      "page": "https://www.pexels.com/photo/chairs-and-wooden-desks-in-an-office-12703094/",
+      "file": "src/cats/companies.jpg"
+    },
+    "gold": {
+      "source": "pexels",
+      "id": 29043373,
+      "page": "https://www.pexels.com/photo/elegant-gold-jewelry-display-in-store-29043373/",
+      "file": "src/cats/gold.jpg"
+    },
+    "social-media": {
+      "source": "pexels",
+      "id": 12123390,
+      "page": "https://www.pexels.com/photo/app-icons-on-a-phone-lying-on-a-desk-12123390/",
+      "file": "src/cats/social-media.jpg"
+    }
+  }
+}

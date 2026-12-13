@@ -1,0 +1,7 @@
+{
+  "note": "Rows kept in the database but not shown as Suez listings. Reversible: delete an entry to restore the row.",
+  "rows": [
+    { "id": "b196", "reason": "العنوان خارج نطاق السويس (الزمالك/الجيزة)", "evidence": "CSV row 196 Karim Madbouly International Academy" },
+    { "id": "b153", "reason": "العنوان خارج نطاق السويس (القاهرة الجديدة)", "evidence": "CSV row 153 AB & Associates" }
+  ]
+}

@@ -1,0 +1,7 @@
+# Secrets and local build inputs (never published)
+.env
+.env.*
+data/admin-secret.json
+node_modules/
+dist/
+*.log
